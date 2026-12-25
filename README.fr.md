@@ -1,3 +1,5 @@
+Français | [English](README.md)
+
 # Analyseur de notes
 
 Programme en ligne de commande qui lit un fichier CSV de notes, calcule les moyennes par élève ou par matière, et affiche la meilleure et la pire note.
